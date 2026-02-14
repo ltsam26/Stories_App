@@ -140,12 +140,22 @@ function App() {
           onStoryViewed={markStoryAsViewedInReel}
         />
       )}
-      <main className="app-content">
-        <p>Welcome to the Stories App!</p>
-        <p>Add a story using the "+" button above. Click on a story circle to view.</p>
-        <p>Stories automatically disappear after 24 hours.</p>
-        <p>Inside the story viewer, you can swipe or click on edges to navigate, or click the trash icon to delete.</p>
-      </main>
+     <main className="app-content">
+  <h2>📚 Your Story Space</h2>
+  
+  <p>
+    Create and share short stories that stay live for 24 hours.
+  </p>
+
+  <ul className="story-instructions">
+    <li>+ Tap the plus button to upload a new story</li>
+    <li>👁️ Click any story circle to start viewing</li>
+    <li>⏳ Stories automatically expire after 24 hours</li>
+    <li>🗑️ Use the delete icon inside the viewer to remove a story</li>
+    <li>👉 Swipe or tap screen edges to navigate between stories</li>
+  </ul>
+</main>
+
     </div>
   );
 }
